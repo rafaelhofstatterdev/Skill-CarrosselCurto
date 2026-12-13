@@ -1,0 +1,62 @@
+CHECAGEM: OK — contraste, margem, sobreposição, palavras e fonte
+
+lâmina 1 (capa, texto-baixo/cena-esq, fundo carvao, 12 palavras)
+  12.80:1  #F2EEE4 sobre #25282A  "Demitido sem"
+  6.06:1  #D99A00 sobre #25282A  "justa causa?"
+  12.80:1  #F2EEE4 sobre #25282A  "Tem dinheiro que é teu. Salv…"
+  12.80:1  #F2EEE4 sobre #25282A  "@urafazitos"
+  12.80:1  #F2EEE4 sobre #25282A  "Arraste →"
+
+lâmina 2 (lista, texto-topo/cena-baixo, fundo gelo, 13 palavras)
+  12.80:1  #25282A sobre #F2EEE4  "O que é teu"
+  12.80:1  #25282A sobre #F2EEE4  "Saldo de salário"
+  12.80:1  #25282A sobre #F2EEE4  "Aviso prévio"
+  12.80:1  #25282A sobre #F2EEE4  "Férias + 1/3"
+  6.06:1  #25282A sobre #D99A00  "13º proporcional"
+  12.80:1  #25282A sobre #F2EEE4  "@urafazitos"
+  12.80:1  #25282A sobre #F2EEE4  "Arraste →"
+
+lâmina 3 (dado, texto-meio/cena-dir, fundo ocre, 17 palavras)
+  6.06:1  #25282A sobre #D99A00  "40%"
+  6.06:1  #25282A sobre #D99A00  "De multa sobre"
+  6.06:1  #25282A sobre #D99A00  "o teu FGTS."
+  6.06:1  #25282A sobre #D99A00  "Quem paga é a empresa. Não s…"
+  6.06:1  #25282A sobre #D99A00  "@urafazitos"
+  6.06:1  #25282A sobre #D99A00  "Arraste →"
+
+lâmina 4 (cena, texto-topo/cena-centro, fundo gelo, 15 palavras)
+  12.80:1  #25282A sobre #F2EEE4  "A empresa tem"
+  4.99:1  #A94732 sobre #F2EEE4  "10 dias"
+  12.80:1  #25282A sobre #F2EEE4  "pra pagar."
+  12.80:1  #25282A sobre #F2EEE4  "Contados do fim do contrato.…"
+  12.80:1  #25282A sobre #F2EEE4  "@urafazitos"
+  12.80:1  #25282A sobre #F2EEE4  "Arraste →"
+
+lâmina 5 (passos, texto-meio/cena-dir, fundo carvao, 23 palavras)
+  12.80:1  #F2EEE4 sobre #25282A  "Seguro-"
+  12.80:1  #F2EEE4 sobre #25282A  "-desemprego"
+  12.80:1  #25282A sobre #F2EEE4  "1"
+  12.80:1  #F2EEE4 sobre #25282A  "Pede de 7 a 120 dias depois."
+  12.80:1  #25282A sobre #F2EEE4  "2"
+  12.80:1  #F2EEE4 sobre #25282A  "No app Carteira de Trabalho …"
+  12.80:1  #25282A sobre #F2EEE4  "3"
+  12.80:1  #F2EEE4 sobre #25282A  "Tenha o termo de rescisão."
+  12.80:1  #F2EEE4 sobre #25282A  "@urafazitos"
+  12.80:1  #F2EEE4 sobre #25282A  "Arraste →"
+
+lâmina 6 (fala, texto-meio/cena-esq, fundo granito, 18 palavras)
+  12.80:1  #25282A sobre #F2EEE4  "Mas a gente é uma família!"
+  4.99:1  #F2EEE4 sobre #A94732  "família que demite por mensa…"
+  4.99:1  #F2EEE4 sobre #A94732  "Carinho é bom."
+  6.06:1  #D99A00 sobre #25282A  "Rescisão paga"
+  4.99:1  #F2EEE4 sobre #A94732  "é melhor."
+  4.99:1  #F2EEE4 sobre #A94732  "@urafazitos"
+  4.99:1  #F2EEE4 sobre #A94732  "Arraste →"
+
+lâmina 7 (fecho, texto-topo/cena-baixo, fundo ocre, 13 palavras)
+  6.06:1  #25282A sobre #D99A00  "Direito que ninguém conhece,…"
+  6.06:1  #25282A sobre #D99A00  "Manda pro grupo do trabalho."
+  6.06:1  #D99A00 sobre #25282A  "Siga @urafazitos"
+  6.06:1  #25282A sobre #D99A00  "@urafazitos"
+
+CHAVES ["tit@80,880,120#-80,80,600|520,320,440","tit@80,120,100#560,840,480|80,840,320","num@80,520,340#520,80,520","tit@80,120,100#240,440,600","tit@80,120,100#640,80,440","balao@320,160,80#40,480,520","tit@80,120,100#400,760,360|680,760,360|80,760,360"]

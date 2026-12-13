@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel curto: as 8 horas (mais-valia)</title>
+<link rel="stylesheet" href="assets/curto.css">
+</head>
+<body>
+<div class="quadro-ui">
+  <h1>As 8 horas — mais-valia em 6 lâminas</h1>
+  <p class="nota">Explicação rápida com humor. Personagens: o trabalhador (capacete) e o patrão (gravata). Objeto recorrente: a marmita que bate ponto. Conta de exemplo, marcada como exemplo.</p>
+  <div class="grade"></div>
+</div>
+
+<!-- 1. CAPA "vaca roxa": a marmita gigante que bate ponto, o trabalhador pequeno ao lado -->
+<section class="s" data-fundo="ocre" data-tipo="capa" data-nome="capa">
+  <div class="tit" style="left:80px;top:96px;width:920px;font-size:128px">Tu trabalha<br>8 horas.</div>
+  <div class="txt" style="left:80px;top:372px;width:620px">Quantas delas são pagas? Arrasta que eu te mostro.</div>
+  <div class="cena" data-objeto="marmita-relogio" data-horas="8" style="left:300px;top:540px;width:760px;height:690px"></div>
+  <div class="cena" data-boneco="trabalhador" data-pose="apontando" style="left:20px;top:850px;width:300px;height:380px"></div>
+</section>
+
+<!-- 2. BALÃO DE FALA: o patrão fala, a lâmina responde -->
+<section class="s" data-fundo="carvao" data-tipo="fala" data-nome="fala">
+  <div class="balao" data-cauda="baixo-dir" style="left:80px;top:110px;width:640px">Te pago o dia inteiro, ué.</div>
+  <div class="cena" data-boneco="patrao" data-pose="mao-na-cintura" style="left:520px;top:420px;width:620px;height:810px"></div>
+  <div class="txt" style="left:80px;top:470px;width:440px">Parece justo. Agora <span class="hl">faz a conta.</span></div>
+  <div class="cena" data-boneco="trabalhador" data-pose="em-pe" style="left:60px;top:790px;width:340px;height:440px"></div>
+</section>
+
+<!-- 3. CONTA FEITA num cartão -->
+<section class="s" data-fundo="gelo" data-tipo="conta" data-nome="conta">
+  <div class="tit" style="left:80px;top:100px;width:920px;font-size:104px">A conta do teu dia</div>
+  <div class="cartao" style="left:80px;top:270px;width:920px">
+    <div class="linha"><span>Tu produz</span><b>R$ 400</b></div>
+    <div class="linha"><span>Teu salário</span><b>R$ 100</b></div>
+    <div class="linha total"><span>Teu salário se paga em</span><b>2 horas</b></div>
+  </div>
+  <div class="rot" style="left:80px;top:760px;width:420px">Conta de exemplo.</div>
+  <div class="cena" data-objeto="marmita-relogio" data-horas="2" style="left:80px;top:880px;width:380px;height:346px"></div>
+  <div class="cena" data-boneco="trabalhador" data-pose="mostrando" data-espelhar style="left:560px;top:760px;width:400px;height:470px"></div>
+</section>
+
+<!-- 4. LISTA com ✗ e ✓ -->
+<section class="s" data-fundo="granito" data-tipo="lista" data-nome="lista">
+  <div class="tit" style="left:80px;top:100px;width:920px;font-size:120px">E as outras<br>6 horas?</div>
+  <div class="lista" style="left:80px;top:420px;width:620px">
+    <div class="item"><span class="marca-item" data-tipo="nao"></span><span>Não vão pro teu bolso.</span></div>
+    <div class="item"><span class="marca-item" data-tipo="nao"></span><span>Não viram folga.</span></div>
+    <div class="item"><span class="marca-item" data-tipo="sim"></span><span><span class="hl">Viram lucro</span> de quem é dono.</span></div>
+  </div>
+  <div class="cena" data-boneco="trabalhador" data-pose="cansado" style="left:700px;top:700px;width:440px;height:530px"></div>
+</section>
+
+<!-- 5. DADO GIGANTE + a piada em caneta (a única do carrossel) -->
+<section class="s" data-fundo="carvao" data-tipo="dado" data-nome="nome">
+  <div class="cena" data-objeto="marmita-relogio" data-horas="2" style="left:50px;top:110px;width:480px;height:448px;--giro:-6deg"></div>
+  <div class="num cor" style="left:600px;top:150px;font-size:330px;text-transform:none">6h</div>
+  <div class="tit" style="left:80px;top:650px;width:920px;font-size:100px">Isso tem nome:<br><span class="cor">mais-valia.</span></div>
+  <div class="txt" style="left:80px;top:890px;width:600px">Trabalho que tu faz e não recebe.</div>
+  <div class="caneta" style="left:470px;top:1030px;width:540px">e o cafezinho de 10 min ainda é descontado</div>
+</section>
+
+<!-- 6. FECHO: a saída + SIGA -->
+<section class="s" data-fundo="ocre" data-tipo="fecho" data-nome="fecho">
+  <div class="tit" style="left:80px;top:100px;width:920px;font-size:108px">Entender a conta<br>é o primeiro passo.</div>
+  <div class="txt" style="left:80px;top:360px;width:860px">O segundo é se organizar com quem bate o mesmo ponto.</div>
+  <div class="botao" style="left:80px;top:560px">Siga @urafazitos</div>
+  <div class="txt menor" style="left:80px;top:720px;width:560px">Manda pro colega de turno.</div>
+  <div class="cena" data-boneco="trabalhador" data-pose="comemorando" style="left:440px;top:850px;width:300px;height:380px"></div>
+  <div class="cena" data-boneco="trabalhador" data-pose="em-pe" style="left:640px;top:850px;width:300px;height:380px"></div>
+  <div class="cena" data-boneco="trabalhador" data-pose="comemorando" data-espelhar style="left:820px;top:850px;width:300px;height:380px"></div>
+</section>
+
+<script src="assets/curto.js"></script>
+</body>
+</html>

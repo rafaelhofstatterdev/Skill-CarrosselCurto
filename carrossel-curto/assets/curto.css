@@ -1,0 +1,135 @@
+/* Carrossel curto ilustrado — Rafazitos (@urafazitos)
+   Lâmina 1080 × 1350. Tudo posicionado em px absolutos dentro de .s.
+   As cores de texto NÃO são escolhidas à mão: curto.js calcula o contraste
+   do fundo de cada lâmina (data-fundo) e preenche as variáveis abaixo. */
+
+@font-face{font-family:"Barlow Condensed";font-weight:700;src:url(fonts/BarlowCondensed-Bold.ttf)}
+@font-face{font-family:"Barlow Condensed";font-weight:800;src:url(fonts/BarlowCondensed-ExtraBold.ttf)}
+@font-face{font-family:"Barlow Condensed";font-weight:900;src:url(fonts/BarlowCondensed-Black.ttf)}
+@font-face{font-family:"Barlow";font-weight:500;src:url(fonts/Barlow-Medium.ttf)}
+@font-face{font-family:"Barlow";font-weight:600;src:url(fonts/Barlow-SemiBold.ttf)}
+@font-face{font-family:"Barlow";font-weight:700;src:url(fonts/Barlow-Bold.ttf)}
+@font-face{font-family:"Caveat Brush";font-weight:400;src:url(fonts/CaveatBrush-Regular.ttf)}
+
+:root{
+  --carvao:#25282A; --ocre:#D99A00; --gelo:#F2EEE4; --granito:#A94732;
+  --info:"Barlow Condensed","Arial Narrow",sans-serif;
+  --texto:"Barlow",system-ui,sans-serif;
+  --caneta:"Caveat Brush",cursive;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* ---------- visão de quadro (sem #sN na URL) e visão de lâmina (#sN) ---------- */
+body{background:#1b1d1e;font-family:var(--texto);color:var(--gelo)}
+body.quadro{padding:40px}
+.quadro h1{font:800 34px/1.1 var(--info);text-transform:uppercase;margin-bottom:8px}
+.quadro .nota{font:500 18px/1.45 var(--texto);max-width:80ch;margin-bottom:24px;color:#cfcac0}
+.grade{display:flex;flex-wrap:wrap;gap:20px}
+.cel{width:324px;height:405px;overflow:hidden;position:relative}
+.cel>.s{transform:scale(.3);transform-origin:0 0}
+.cel figcaption{font:600 14px/1.3 var(--texto);margin-top:6px;color:#cfcac0}
+#checagem{white-space:pre-wrap;font:500 15px/1.5 ui-monospace,Menlo,monospace;background:#111;color:#e8e3d8;padding:18px;margin-top:28px;max-width:1100px}
+body.lamina{background:transparent}
+body.lamina .s{display:none}
+body.lamina .s.on{display:block}
+body.lamina .quadro-ui{display:none}
+
+/* ---------- lâmina ---------- */
+.s{width:1080px;height:1350px;position:relative;overflow:hidden;
+   background:var(--fundo);color:var(--tinta)}
+.s>*{position:absolute}
+
+/* Título: Barlow Condensed caixa alta (regra da marca). 84–130px. */
+.tit{font:800 112px/.96 var(--info);text-transform:uppercase;letter-spacing:.01em}
+.tit.acento-empilhado{line-height:1}
+/* Número ou palavra gigante (capa, dado). 220–420px. */
+.num{font:900 360px/.82 var(--info);text-transform:uppercase;letter-spacing:-.01em}
+/* Texto: Barlow 600, caixa de frase. 36–50px. */
+.txt{font:600 46px/1.24 var(--texto)}
+.txt.menor{font-size:38px}
+/* Rótulo pequeno (fonte, "conta de exemplo"). Nunca abaixo de 26px aqui. */
+.rot{font:500 28px/1.3 var(--texto);opacity:1}
+/* Caneta: no máximo UMA por carrossel, para a piada ou o contraponto. */
+.caneta{font:400 58px/1.05 var(--caneta);transform:rotate(-4deg);transform-origin:0 50%;color:var(--destaque)}
+
+/* O destaque criativo: um bloco chapado atrás da frase, como tira de lambe.
+   Um por lâmina, no máximo. curto.js escolhe as cores pelo contraste. */
+.hl{background:var(--hl-fundo);color:var(--hl-tinta);padding:0 .14em;
+    -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.cor{color:var(--destaque)}
+
+/* Cartão: bloco chapado de cor contrastante (conta, lista, citação). Canto vivo. */
+.cartao{background:var(--bloco);color:var(--bloco-tinta);padding:44px 48px}
+.cartao .linha{display:flex;justify-content:space-between;align-items:baseline;gap:28px;
+  font:600 44px/1.2 var(--texto);padding:16px 0}
+.cartao .linha b{font:800 64px/1 var(--info);white-space:nowrap;font-variant-numeric:tabular-nums}
+.cartao .linha.total{border-top:6px solid var(--bloco-tinta);margin-top:14px;padding-top:28px}
+.cartao .linha.total b{color:var(--bloco-destaque)}
+
+/* Balão de fala: bloco contrastante com rabicho reto. data-cauda="baixo-dir|baixo-esq|dir|esq" */
+.balao{background:var(--bloco);color:var(--bloco-tinta);padding:40px 46px;
+  font:800 76px/1 var(--info);text-transform:uppercase}
+.balao::after{content:"";position:absolute;width:0;height:0;border-style:solid}
+.balao[data-cauda="baixo-dir"]::after{right:90px;bottom:-58px;border-width:58px 0 0 70px;border-color:var(--bloco) transparent transparent transparent}
+.balao[data-cauda="baixo-esq"]::after{left:90px;bottom:-58px;border-width:58px 70px 0 0;border-color:var(--bloco) transparent transparent transparent}
+.balao[data-cauda="dir"]::after{right:-62px;top:56px;border-width:0 0 56px 62px;border-color:transparent transparent transparent var(--bloco)}
+.balao[data-cauda="esq"]::after{left:-62px;top:56px;border-width:0 62px 56px 0;border-color:transparent var(--bloco) transparent transparent}
+
+/* Lista com ✓ e ✗ em bloco (canto vivo). */
+.lista{display:flex;flex-direction:column;gap:34px}
+.lista .item{display:flex;align-items:center;gap:30px;font:600 50px/1.15 var(--texto)}
+.lista .marca-item{flex:0 0 76px;height:76px;position:relative}
+.lista .marca-item svg{position:absolute;inset:0;width:100%;height:100%}
+
+/* Dois lados (antes/depois, dizem/na real). */
+.dois{display:flex;gap:0}
+.dois>div{flex:1;padding:40px 44px}
+.dois h3{font:800 54px/1 var(--info);text-transform:uppercase;margin-bottom:22px}
+.dois p{font:600 40px/1.25 var(--texto)}
+
+/* Botão do fecho: rótulo caixa alta, canto quase reto, sombra-cartaz dura. */
+.botao{background:var(--botao);color:var(--botao-tinta);font:800 56px/1 var(--info);
+  text-transform:uppercase;letter-spacing:.04em;padding:26px 40px;border-radius:3px;
+  box-shadow:10px 10px 0 var(--botao-sombra)}
+
+/* Cena: personagem, objeto ou recorte. Sempre um div com left/top/width/height;
+   o SVG ou a imagem dentro dele a 100%. Pode sair pela borda lateral de propósito. */
+.cena{z-index:1}
+.cena>svg,.cena>img{width:100%;height:100%;display:block;object-fit:contain}
+.cena.recorte>img{object-fit:cover}
+
+/* Rodapé gerado por curto.js: letreiro, @, ARRASTE →. Sem faixa atrás. */
+.rod{left:80px;right:80px;bottom:62px;height:46px;display:flex;align-items:center;justify-content:space-between;
+  font:700 32px/1 var(--info);letter-spacing:.06em;z-index:3}
+.rod img{height:46px;width:auto;display:block}
+.rod .arroba{position:absolute;left:50%;transform:translateX(-50%);text-transform:none;letter-spacing:.02em}
+.rod .arr{text-transform:uppercase}
+.dois .bloco{background:var(--bloco);color:var(--bloco-tinta)}
+.dois .bloco .cor{color:var(--bloco-destaque)}
+
+/* Objeto espelhado ou girado: data-espelhar no div.cena; giro com style="--giro:-8deg". */
+.cena[data-objeto]>svg{transform:rotate(var(--giro,0deg))}
+.cena[data-objeto][data-espelhar]>svg{transform:scaleX(-1) rotate(var(--giro,0deg))}
+
+/* Etiqueta: rótulo chapado, como tira de lambe ("ELES:", "ANTES", "PASSO 1"). */
+.etiqueta{background:var(--bloco);color:var(--bloco-tinta);font:800 40px/1 var(--info);text-transform:uppercase;letter-spacing:.04em;padding:14px 22px}
+
+/* Passos: sequência real (serviço útil). Número em quadrado chapado. */
+.passos{display:flex;flex-direction:column;gap:30px}
+.passo{display:flex;align-items:center;gap:30px;font:600 46px/1.15 var(--texto)}
+.passo .n{flex:0 0 84px;height:84px;display:flex;align-items:center;justify-content:center;background:var(--bloco);color:var(--bloco-tinta);font:900 58px/1 var(--info)}
+
+/* Barras em HTML (valores e rótulos são texto de verdade, a checagem enxerga). Altura em style="height:…px". */
+.barras{display:flex;align-items:flex-end;gap:36px}
+.barras .col{flex:1;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-end;text-align:center}
+.barras .v{font:800 60px/1 var(--info);margin-bottom:14px;font-variant-numeric:tabular-nums}
+.barras .b{background:var(--tinta)}
+.barras .col.dest .b{background:var(--destaque)}
+.barras .r{font:600 34px/1.15 var(--texto);margin-top:16px}
+
+/* Percurso: linha com paradas (linha de ônibus, linha do tempo curta, etapas). */
+.percurso{border-left:16px solid var(--tinta);padding-left:56px;display:flex;flex-direction:column;gap:46px}
+.parada{position:relative;font:600 44px/1.15 var(--texto)}
+.parada b{display:block;font:800 52px/1 var(--info);text-transform:uppercase;margin-bottom:6px}
+.parada::before{content:"";position:absolute;left:-92px;top:4px;width:56px;height:56px;box-sizing:border-box;background:var(--fundo);border:14px solid var(--tinta)}
+.parada.atual::before{background:var(--tinta)}

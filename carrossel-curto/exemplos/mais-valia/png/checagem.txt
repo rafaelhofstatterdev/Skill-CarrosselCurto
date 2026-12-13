@@ -1,0 +1,56 @@
+CHECAGEM: OK — contraste, margem, sobreposição, palavras e fonte
+
+lâmina 1 (capa, texto-topo/cena-baixo, fundo ocre, 13 palavras)
+  6.06:1  #25282A sobre #D99A00  "Tu trabalha"
+  6.06:1  #25282A sobre #D99A00  "8 horas."
+  6.06:1  #25282A sobre #D99A00  "Quantas delas são pagas? Arr…"
+  6.06:1  #25282A sobre #D99A00  "@urafazitos"
+  6.06:1  #25282A sobre #D99A00  "Arraste →"
+
+lâmina 2 (fala, texto-topo/cena-dir, fundo carvao, 12 palavras)
+  12.80:1  #25282A sobre #F2EEE4  "Te pago o dia inteiro, ué."
+  12.80:1  #F2EEE4 sobre #25282A  "Parece justo. Agora"
+  6.06:1  #25282A sobre #D99A00  "faz a conta."
+  12.80:1  #F2EEE4 sobre #25282A  "@urafazitos"
+  12.80:1  #F2EEE4 sobre #25282A  "Arraste →"
+
+lâmina 3 (conta, texto-topo/cena-baixo, fundo gelo, 23 palavras)
+  12.80:1  #25282A sobre #F2EEE4  "A conta do teu dia"
+  12.80:1  #F2EEE4 sobre #25282A  "Tu produz"
+  12.80:1  #F2EEE4 sobre #25282A  "R$ 400"
+  12.80:1  #F2EEE4 sobre #25282A  "Teu salário"
+  12.80:1  #F2EEE4 sobre #25282A  "R$ 100"
+  12.80:1  #F2EEE4 sobre #25282A  "Teu salário se paga em"
+  6.06:1  #D99A00 sobre #25282A  "2 horas"
+  12.80:1  #25282A sobre #F2EEE4  "Conta de exemplo."
+  12.80:1  #25282A sobre #F2EEE4  "@urafazitos"
+  12.80:1  #25282A sobre #F2EEE4  "Arraste →"
+
+lâmina 4 (lista, texto-topo/cena-dir, fundo granito, 19 palavras)
+  4.99:1  #F2EEE4 sobre #A94732  "E as outras"
+  4.99:1  #F2EEE4 sobre #A94732  "6 horas?"
+  4.99:1  #F2EEE4 sobre #A94732  "Não vão pro teu bolso."
+  4.99:1  #F2EEE4 sobre #A94732  "Não viram folga."
+  6.06:1  #D99A00 sobre #25282A  "Viram lucro"
+  4.99:1  #F2EEE4 sobre #A94732  "de quem é dono."
+  4.99:1  #F2EEE4 sobre #A94732  "@urafazitos"
+  4.99:1  #F2EEE4 sobre #A94732  "Arraste →"
+
+lâmina 5 (dado, texto-meio/cena-esq, fundo carvao, 21 palavras)
+  6.06:1  #D99A00 sobre #25282A  "6h"
+  12.80:1  #F2EEE4 sobre #25282A  "Isso tem nome:"
+  6.06:1  #D99A00 sobre #25282A  "mais-valia."
+  12.80:1  #F2EEE4 sobre #25282A  "Trabalho que tu faz e não re…"
+  6.06:1  #D99A00 sobre #25282A  "e o cafezinho de 10 min aind…"
+  12.80:1  #F2EEE4 sobre #25282A  "@urafazitos"
+  12.80:1  #F2EEE4 sobre #25282A  "Arraste →"
+
+lâmina 6 (fecho, texto-topo/cena-dir, fundo ocre, 25 palavras)
+  6.06:1  #25282A sobre #D99A00  "Entender a conta"
+  6.06:1  #25282A sobre #D99A00  "é o primeiro passo."
+  6.06:1  #25282A sobre #D99A00  "O segundo é se organizar com…"
+  6.06:1  #D99A00 sobre #25282A  "Siga @urafazitos"
+  6.06:1  #25282A sobre #D99A00  "Manda pro colega de turno."
+  6.06:1  #25282A sobre #D99A00  "@urafazitos"
+
+CHAVES ["tit@80,80,120#320,560,760|40,840,320","balao@80,120,80#520,440,640|80,800,360","tit@80,120,100#560,760,400|80,880,400","tit@80,120,120#720,720,440","num@600,160,340#40,120,480","tit@80,120,100#440,840,320|640,840,320|840,840,320"]

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Carrossel curto: [TÍTULO]</title>
+<!--
+  BIBLIOTECA DE TIPOS — não é molde. Veja references/composicoes.md antes de montar.
+  1. Copie para carrosseis/<tema>/carrossel.html e ligue a pasta assets ao lado:  ln -s <skill>/assets assets
+  2. Cada <section class="s"> é uma lâmina. Obrigatórios: data-tipo (capa, fala, conta, lista, dado, dois-lados,
+     passos, grafico, percurso, pergunta, meme, cena, fecho) e data-fundo (carvao | ocre | granito | gelo).
+     A cor do texto NÃO se escolhe: o curto.js calcula pelo contraste.
+  3. Escolha 5 a 8 tipos que contam ESTA história; nunca o mesmo tipo seguido.
+     MUDE as posições: a checagem reprova lâmina com a diagramação exata deste arquivo
+     e três lâminas seguidas com a mesma composição (lado da cena + altura do texto).
+  4. Personagens: data-boneco (pessoa, mulher, trabalhador, trabalhadora, patrao, estudante, idoso, idosa,
+     motorista, saude, enfermeira, entregador, militante) + data-pose (em-pe, andando, correndo, apontando,
+     mostrando, acenando, pensando, protesto, comemorando, mao-na-cintura, bracos-abertos, cansado, sentado)
+     + data-acessorios extras (capacete, bone, coque, saia, gravata, pasta, mochila, bengala, cruz, sacola,
+     caixa, celular, megafone, placa) + data-espelhar. Div ≈ 0,78 × altura; pés na base do div.
+     Objetos (data-objeto): marmita-relogio, relogio, calendario, onibus, casa, predio, fabrica, escola,
+     posto-saude, cedula, moedas, carrinho, sacola, boleto, carteira-trabalho, celular, megafone, nuvem-chuva,
+     seta, chave, cadeado. Opções: data-horas, data-minutos, data-dia, data-quantidade, data-andares,
+     data-direcao, data-vazio="sim", data-vapor="sim", data-cor, data-espelhar, style="--giro:-8deg".
+     Veja catalogo.html. Chão das cenas em top+height ≤ 1230.
+  5. Renderize e cheque: scripts/render.sh carrossel.html png   (código 3 = problema; corrija até OK)
+-->
+<link rel="stylesheet" href="assets/curto.css">
+</head>
+<body>
+<div class="quadro-ui">
+  <h1>[Título do carrossel]</h1>
+  <p class="nota">[O que o carrossel diz, o elenco e o objeto recorrente.]</p>
+  <div class="grade"></div>
+</div>
+
+<!-- CAPA — vaca roxa: coisa fora do normal do tema + número ou frase enorme + gancho -->
+<section class="s" data-tipo="capa" data-fundo="carvao" data-nome="capa">
+  <div class="num cor" style="left:70px;top:110px;font-size:250px">[42%]</div>
+  <div class="tit" style="left:80px;top:400px;width:560px;font-size:96px">[O gancho<br>enorme.]</div>
+  <div class="txt" style="left:80px;top:640px;width:520px">[Uma linha que pergunta ou torce.]</div>
+  <div class="cena" data-objeto="predio" data-andares="12" style="left:720px;top:180px;width:400px;height:1050px"></div>
+  <div class="cena" data-boneco="pessoa" data-pose="pensando" style="left:150px;top:880px;width:270px;height:350px"></div>
+</section>
+
+<!-- FALA — data-cauda = baixo-dir | baixo-esq | dir | esq -->
+<section class="s" data-tipo="fala" data-fundo="granito" data-nome="fala">
+  <div class="cena" data-boneco="patrao" data-pose="bracos-abertos" style="left:-40px;top:520px;width:560px;height:710px"></div>
+  <div class="balao" data-cauda="baixo-esq" style="left:380px;top:200px;width:600px">[A frase do senso comum.]</div>
+  <div class="txt" style="left:560px;top:700px;width:440px">[A resposta.] <span class="hl">[o destaque.]</span></div>
+</section>
+
+<!-- CONTA — conta ilustrativa leva "Conta de exemplo." -->
+<section class="s" data-tipo="conta" data-fundo="gelo" data-nome="conta">
+  <div class="cena" data-objeto="carrinho" style="left:80px;top:90px;width:420px;height:340px"></div>
+  <div class="tit" style="left:540px;top:140px;width:460px;font-size:88px">[Título<br>da conta]</div>
+  <div class="cartao" style="left:80px;top:500px;width:920px">
+    <div class="linha"><span>[Item]</span><b>[R$ 0]</b></div>
+    <div class="linha"><span>[Item]</span><b>[R$ 0]</b></div>
+    <div class="linha total"><span>[Resultado]</span><b>[R$ 0]</b></div>
+  </div>
+  <div class="rot" style="left:80px;top:1010px;width:600px">[Conta de exemplo. / Fonte: …]</div>
+</section>
+
+<!-- LISTA ✓ / ✗ — 2 a 4 itens -->
+<section class="s" data-tipo="lista" data-fundo="ocre" data-nome="lista">
+  <div class="tit" style="left:80px;top:560px;width:920px;font-size:104px">[O que é teu]</div>
+  <div class="lista" style="left:80px;top:720px;width:900px">
+    <div class="item"><span class="marca-item" data-tipo="sim"></span><span>[Item.]</span></div>
+    <div class="item"><span class="marca-item" data-tipo="sim"></span><span>[Item.]</span></div>
+    <div class="item"><span class="marca-item" data-tipo="nao"></span><span><span class="hl">[Item errado]</span></span></div>
+  </div>
+  <div class="cena" data-objeto="carteira-trabalho" style="left:600px;top:60px;width:360px;height:440px;--giro:8deg"></div>
+  <div class="cena" data-boneco="trabalhadora" data-pose="apontando" style="left:120px;top:110px;width:330px;height:420px"></div>
+</section>
+
+<!-- DADO — um número e o nome dele -->
+<section class="s" data-tipo="dado" data-fundo="gelo" data-nome="dado">
+  <div class="cena" data-objeto="moedas" data-quantidade="5" style="left:560px;top:120px;width:460px;height:400px"></div>
+  <div class="num cor" style="left:70px;top:560px;font-size:340px;text-transform:none">[10d]</div>
+  <div class="tit" style="left:80px;top:880px;width:920px;font-size:84px">[O nome desse número.]</div>
+  <div class="rot" style="left:80px;top:1080px;width:700px">[Fonte: …]</div>
+</section>
+
+<!-- DOIS LADOS — antes/depois, o que dizem/o que é -->
+<section class="s" data-tipo="dois-lados" data-fundo="carvao" data-nome="dois-lados">
+  <div class="dois" style="left:80px;top:120px;width:920px">
+    <div><h3>[Dizem]</h3><p>[Frase curta.]</p></div>
+    <div class="bloco"><h3 class="cor">[Na real]</h3><p>[Frase curta.]</p></div>
+  </div>
+  <div class="cena" data-boneco="motorista" data-pose="cansado" style="left:80px;top:640px;width:320px;height:590px"></div>
+  <div class="cena" data-objeto="onibus" style="left:440px;top:820px;width:640px;height:400px"></div>
+</section>
+
+<!-- PASSOS — sequência real (serviço útil); o número é a ordem, não enfeite -->
+<section class="s" data-tipo="passos" data-fundo="gelo" data-nome="passos">
+  <div class="tit" style="left:80px;top:100px;width:620px;font-size:96px">[Como pedir]</div>
+  <div class="passos" style="left:80px;top:300px;width:600px">
+    <div class="passo"><span class="n">1</span><span>[Passo curto.]</span></div>
+    <div class="passo"><span class="n">2</span><span>[Passo curto.]</span></div>
+    <div class="passo"><span class="n">3</span><span>[Passo curto.]</span></div>
+  </div>
+  <div class="cena" data-boneco="idosa" data-pose="sentado" data-acessorios="celular" style="left:660px;top:700px;width:420px;height:530px"></div>
+</section>
+
+<!-- GRÁFICO — barras com número real e fonte; altura proporcional ao valor -->
+<section class="s" data-tipo="grafico" data-fundo="carvao" data-nome="grafico">
+  <div class="tit" style="left:80px;top:100px;width:920px;font-size:92px">[O que subiu mais]</div>
+  <div class="barras" style="left:80px;top:300px;width:640px;height:700px">
+    <div class="col"><div class="v">[3%]</div><div class="b" style="height:120px"></div><div class="r">[Salário]</div></div>
+    <div class="col dest"><div class="v">[11%]</div><div class="b" style="height:440px"></div><div class="r">[Aluguel]</div></div>
+  </div>
+  <div class="rot" style="left:80px;top:1080px;width:640px">[Fonte: …]</div>
+  <div class="cena" data-boneco="estudante" data-pose="pensando" style="left:740px;top:740px;width:330px;height:490px"></div>
+</section>
+
+<!-- PERCURSO — linha com paradas (rota, etapas, linha do tempo curta) -->
+<section class="s" data-tipo="percurso" data-fundo="ocre" data-nome="percurso">
+  <div class="tit" style="left:80px;top:100px;width:920px;font-size:92px">[O caminho]</div>
+  <div class="percurso" style="left:110px;top:300px;width:560px">
+    <div class="parada"><b>[Parada]</b>[O que acontece.]</div>
+    <div class="parada"><b>[Parada]</b>[O que acontece.]</div>
+    <div class="parada atual"><b>[Agora]</b>[O que acontece.]</div>
+  </div>
+  <div class="cena" data-boneco="trabalhador" data-pose="andando" style="left:700px;top:760px;width:360px;height:470px"></div>
+</section>
+
+<!-- PERGUNTA — uma pergunta gigante, a cena pequena -->
+<section class="s" data-tipo="pergunta" data-fundo="granito" data-nome="pergunta">
+  <div class="tit" style="left:80px;top:260px;width:920px;font-size:150px;text-align:center">[E aí,<br>quem paga?]</div>
+  <div class="cena" data-objeto="boleto" style="left:400px;top:760px;width:280px;height:400px;--giro:-6deg"></div>
+</section>
+
+<!-- MEME — dois quadros com etiqueta ("ELES:" / "NÓS:", "O PLANO" / "A REALIDADE") -->
+<section class="s" data-tipo="meme" data-fundo="gelo" data-nome="meme">
+  <div class="etiqueta" style="left:80px;top:100px">[Eles:]</div>
+  <div class="txt" style="left:80px;top:200px;width:520px">[A versão deles.]</div>
+  <div class="cena" data-boneco="patrao" data-pose="comemorando" style="left:700px;top:90px;width:300px;height:420px"></div>
+  <div class="etiqueta" style="left:80px;top:640px">[Nós:]</div>
+  <div class="txt" style="left:80px;top:740px;width:520px">[A versão nossa.]</div>
+  <div class="cena" data-boneco="trabalhador" data-pose="cansado" style="left:700px;top:760px;width:340px;height:470px"></div>
+</section>
+
+<!-- CENA — uma cena grande e uma frase; a piada em caneta, se for aqui (máximo UMA .caneta no carrossel) -->
+<section class="s" data-tipo="cena" data-fundo="carvao" data-nome="cena">
+  <div class="cena" data-objeto="nuvem-chuva" style="left:200px;top:100px;width:680px;height:620px"></div>
+  <div class="tit" style="left:80px;top:780px;width:920px;font-size:96px;text-align:center">[Uma frase.]</div>
+  <div class="caneta" style="left:300px;top:960px;width:520px">[a piada]</div>
+</section>
+
+<!-- FECHO — a saída + SIGA, o elenco junto. Última lâmina: sem "ARRASTE →" (automático). -->
+<section class="s" data-tipo="fecho" data-fundo="ocre" data-nome="fecho">
+  <div class="cena" data-boneco="militante" data-pose="mostrando" style="left:40px;top:80px;width:380px;height:500px"></div>
+  <div class="cena" data-boneco="mulher" data-pose="protesto" style="left:420px;top:80px;width:380px;height:500px"></div>
+  <div class="tit" style="left:80px;top:640px;width:920px;font-size:100px">[A saída em<br>uma frase.]</div>
+  <div class="txt" style="left:80px;top:870px;width:600px">[O passo seguinte.]</div>
+  <div class="botao" style="left:80px;top:1020px">Siga @urafazitos</div>
+</section>
+
+<script src="assets/curto.js"></script>
+</body>
+</html>
